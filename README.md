@@ -7,7 +7,7 @@ The website is built with simple front-end technologies and designed for fast de
 
 Lake Apps is a digital brand focused on modern websites, custom software, and digital growth solutions. This static website presents the company’s services, team structure, and contact information in a clean, professional, and responsive design.
 
-The project uses a minimalist black-and-white visual style with electric gradient accents inspired by the following color palette:
+The project uses a minimalist black-and-white visual style with electric gradient accents inspired by the following color palette
 
 ```css
 linear-gradient(135deg, #ff006e, #2563eb, #ffbe0b)
